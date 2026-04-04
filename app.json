@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "PetAdopt",
+    "slug": "petadopt",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#007AFF"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.petadopt.app",
+      "buildNumber": "1.0.0",
+      "infoPlist": {
+        "NSCameraUsageDescription": "PetAdopt necesita acceso a la cámara para tomar fotos de mascotas",
+        "NSPhotoLibraryUsageDescription": "PetAdopt necesita acceso a la galería para seleccionar fotos de mascotas",
+        "NSLocationWhenInUseUsageDescription": "PetAdopt necesita acceso a tu ubicación para mostrar mascotas cercanas"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#007AFF"
+      },
+      "package": "com.petadopt.app",
+      "versionCode": 1,
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-image-picker"
+    ],
+    "extra": {
+      "apiUrl": "https://api.petadopt.com",
+      "environment": "production"
+    },
+    "scheme": "petadopt",
+    "platforms": ["ios", "android", "web"]
+  }
+}
